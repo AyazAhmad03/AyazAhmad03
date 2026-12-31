@@ -41,7 +41,7 @@ A multi-agent system or platform that automates the machine learning workflow en
 [View the repository](https://github.com/AyazAhmad03/MLPilot)
 
 ---
-### [Loan Assistant](https://mlpilot.ayaza.me) · AI-Powered Loan Assistance System
+### [Loan Assistant](https://github.com/AyazAhmad03/Loan-Assistant) · AI-Powered Loan Assistance System
 
 Developed an AI-powered Loan Assistant using Python and FastAPI to streamline loan-related queries and automate employee assistance. Implemented an intelligent workflow that processes employee queries, identifies loan-related intents, retrieves relevant applicant and loan information, and generates context-aware responses using LLMs.
 
