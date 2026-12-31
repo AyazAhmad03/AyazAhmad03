@@ -1,7 +1,7 @@
 <img src="assets/header (1).svg" alt="Ayaz Ahmad, AI engineer." width="100%">
 
 <p align="center">
-<a href="https://ayaza.me">Portfolio</a> · <a href="(https://www.linkedin.com/in/ayaz-ahmad-276474319/)">LinkedIn</a> · <a href="mailto:ayazahmad5652@gmail.com">Email</a>
+<a href="https://ayaza.me">Portfolio</a> · <a href="https://www.linkedin.com/in/ayaz-ahmad-276474319/">LinkedIn</a> · <a href="mailto:ayazahmad5652@gmail.com">Email</a>
 </p>
 
 I'm Ayaz, a final-year B.Tech student in Artificial Intelligence & ML. I build retrieval-augmented generation (RAG) systems and autonomous AI agents. My rule is simple: ground every answer in real data, and show where it came from.
