@@ -6,6 +6,8 @@
 
 I'm Ayaz, a final-year B.Tech student in Artificial Intelligence and Machine Learning, interested in applied AI and intelligent software systems. I develop AI-powered applications and autonomous workflows, translating machine learning and Generative AI capabilities into practical, scalable solutions.
 
+<img align="right" width="88" src="assets/rabot.svg" alt="Rabot icon">
+
 ## [RABOT](https://rabot.ayaza.me) · Research assistant
 
 Can an AI assistant answer a question using only what the paper actually says?
@@ -41,6 +43,9 @@ A multi-agent system or platform that automates the machine learning workflow en
 [View the repository](https://github.com/AyazAhmad03/MLPilot)
 
 ---
+
+<img align="right" width="88" src="assets/loan-assistant.svg" alt="loan-assistant icon">
+
 ### [Loan Assistant](https://github.com/AyazAhmad03/Loan-Assistant) · AI-Powered Loan Assistance System
 
 Developed an AI-powered Loan Assistant using Python and FastAPI to streamline loan-related queries and automate employee assistance. Implemented an intelligent workflow that processes employee queries, identifies loan-related intents, retrieves relevant applicant and loan information, and generates context-aware responses using LLMs.
