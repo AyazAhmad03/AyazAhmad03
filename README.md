@@ -49,13 +49,22 @@ Developed an AI-powered Loan Assistant using Python and FastAPI to streamline lo
 
 [View the repository](https://github.com/AyazAhmad03/Loan-Assistant)
 
+---
 
-<br clear="right">
+<div align="center">
 
-## What I work with
+### *Building AI systems that turn information into intelligence.*
 
-- **Languages:** Python, C++, C, Java, SQL
-- **Machine learning:** data preprocessing, EDA, ML algorithms, model training and evaluation
-- **Deep learning:** neural networks, CNNs, RNNs, LSTMs, transfer learning, TensorFlow, PyTorch
-- **NLP:** text preprocessing, sentiment analysis, NER, Word2Vec, GloVe, Transformers
-- **RAG:** LangChain, ChromaDB, Streamlit
+Focused on Applied AI, Machine Learning, and intelligent software solutions.
+
+<br/>
+
+**Open to AI/ML Opportunities**
+
+Interested in building impactful AI solutions? Let's connect.
+
+[**Email Me**](mailto:your-email@example.com)
+
+</div>
+
+---
