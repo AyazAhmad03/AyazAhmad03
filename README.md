@@ -63,7 +63,7 @@ Focused on Applied AI, Machine Learning, and intelligent software solutions.
 
 Interested in building impactful AI solutions? Let's connect.
 
-[**Email Me**](mailto:your-email@example.com)
+[**Email Me**](mailto:ayazahmad5652@gmail.com)
 
 </div>
 
