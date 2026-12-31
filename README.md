@@ -4,7 +4,7 @@
 <a href="https://ayaza.me">Portfolio</a> · <a href="https://www.linkedin.com/in/ayaz-ahmad-276474319/">LinkedIn</a> · <a href="mailto:ayazahmad5652@gmail.com">Email</a>
 </p>
 
-I'm Ayaz, a final-year B.Tech student in Artificial Intelligence & ML. I build retrieval-augmented generation (RAG) systems and autonomous AI agents. My rule is simple: ground every answer in real data, and show where it came from.
+I'm Ayaz, a final-year B.Tech student in Artificial Intelligence and Machine Learning, interested in applied AI and intelligent software systems. I develop AI-powered applications and autonomous workflows, translating machine learning and Generative AI capabilities into practical, scalable solutions.
 
 ## [RABOT](https://rabot.ayaza.me) · Research assistant
 
