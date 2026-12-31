@@ -1,16 +1,47 @@
+<img src="assets/header.svg" alt="Ayaz Ahmad, AI engineer." width="100%">
 
 <p align="center">
-  <a href="https://github.com/AyazAhad03">
-    <img src="./assets/profile.svg" width="100%" alt="Ayaz Ahmad — AI Engineer, B.Tech (AI &amp; ML). I build systems around models: retrieval, agents, and the plumbing that makes them dependable." />
-  </a>
+<a href="https://your-site.dev">Portfolio</a> · <a href="https://linkedin.com/in/your-handle">LinkedIn</a> · <a href="mailto:you@example.com">Email</a>
 </p>
 
-<p align="center">
-  <a href="https://rabot.ayaza.me"><b>RABOT</b> — live demo ↗</a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/AyazAhad03/rabot">code</a>
-  &nbsp;&nbsp;|&nbsp;&nbsp;
-  <a href="https://mlpilot.ayaza.me"><b>MLPilot</b> — live demo ↗</a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/AyazAhad03/mlpilot">code</a>
-</p>
+I'm Ayaz, a final-year B.Tech student in Artificial Intelligence & ML. I build retrieval-augmented generation (RAG) systems and autonomous AI agents. My rule is simple: ground every answer in real data, and show where it came from.
+
+## [RABOT](https://github.com/AyazAhmad03/RABOT) · Research assistant
+
+Can an AI assistant answer a question using only what the paper actually says?
+
+RABOT is my attempt at a yes. You search for papers, get a structured summary, and ask questions that are answered strictly from the paper's own text, with the source passages shown next to every answer.
+
+<details>
+<summary><b>How it answers</b></summary>
+
+<br>
+
+1. The paper is split into passages and stored in a vector database (ChromaDB).
+2. Your question retrieves the most relevant passages.
+3. The model answers from those passages and nothing else.
+4. The passages are shown with the answer, so you can check it yourself.
+
+Built with LangChain and Streamlit.
+
+</details>
+
+[View the repository](https://github.com/AyazAhmad03/RABOT)
+
+## More projects
+
+<img align="right" width="88" src="assets/mlpilot.svg" alt="MLPilot icon">
+
+**[MLPilot](https://github.com/AyazAhmad03/MLPilot)** · Autonomous ML agent
+
+An AI agent that automates the machine learning workflow end to end: dataset analysis, preprocessing, model training and evaluation, with minimal manual steps. Built in Python.
+
+<br clear="right">
+
+## What I work with
+
+- **Languages:** Python, C++, C, Java, SQL
+- **Machine learning:** data preprocessing, EDA, ML algorithms, model training and evaluation
+- **Deep learning:** neural networks, CNNs, RNNs, LSTMs, transfer learning, TensorFlow, PyTorch
+- **NLP:** text preprocessing, sentiment analysis, NER, Word2Vec, GloVe, Transformers
+- **RAG:** LangChain, ChromaDB, Streamlit
