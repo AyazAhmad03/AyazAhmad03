@@ -32,7 +32,7 @@ Built with LangChain.
 
 <img align="right" width="88" src="assets/mlpilot.svg" alt="MLPilot icon">
 
-**[MLPilot](https://mlpilot.ayaza.me)** · Autonomous ML agent
+### [MLPilot](https://mlpilot.ayaza.me)** · Autonomous ML agent
 
 A multi-agent system or platform that automates the machine learning workflow end to end: dataset analysis, preprocessing, model training and evaluation, with minimal manual steps. Built in Python using langgraph.
 
@@ -41,7 +41,7 @@ A multi-agent system or platform that automates the machine learning workflow en
 [View the repository](https://github.com/AyazAhmad03/MLPilot)
 
 ---
-**[Loan Assitant](https://mlpilot.ayaza.me)** · AI-Powered Loan Assistance System
+### [Loan Assitant](https://mlpilot.ayaza.me)** · AI-Powered Loan Assistance System
 
 Developed an AI-powered Loan Assistant using Python and FastAPI to streamline loan-related queries and automate employee assistance. Implemented an intelligent workflow that processes employee queries, identifies loan-related intents, retrieves relevant applicant and loan information, and generates context-aware responses using LLMs.
 
