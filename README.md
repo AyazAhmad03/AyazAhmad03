@@ -1,4 +1,4 @@
-<img src="assets/header1.svg" alt="Ayaz Ahmad, AI engineer." width="100%">
+<img src="assets/header (1).svg" alt="Ayaz Ahmad, AI engineer." width="100%">
 
 <p align="center">
 <a href="https//:ayaza.me">Portfolio</a> · <a href="https://linkedin.com/in/your-handle">LinkedIn</a> · <a href="mailto:ayazahmad5652@gmail.com">Email</a>
