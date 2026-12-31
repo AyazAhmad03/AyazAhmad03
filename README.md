@@ -1,12 +1,12 @@
 <img src="assets/header (1).svg" alt="Ayaz Ahmad, AI engineer." width="100%">
 
 <p align="center">
-<a href="https//:ayaza.me">Portfolio</a> · <a href="https://linkedin.com/in/your-handle">LinkedIn</a> · <a href="mailto:ayazahmad5652@gmail.com">Email</a>
+<a href="https://ayaza.me">Portfolio</a> · <a href="(https://www.linkedin.com/in/ayaz-ahmad-276474319/)">LinkedIn</a> · <a href="mailto:ayazahmad5652@gmail.com">Email</a>
 </p>
 
 I'm Ayaz, a final-year B.Tech student in Artificial Intelligence & ML. I build retrieval-augmented generation (RAG) systems and autonomous AI agents. My rule is simple: ground every answer in real data, and show where it came from.
 
-## [RABOT](https://github.com/AyazAhmad03/RABOT) · Research assistant
+## [RABOT](https://rabot.ayaza.me) · Research assistant
 
 Can an AI assistant answer a question using only what the paper actually says?
 
@@ -22,19 +22,32 @@ RABOT is my attempt at a yes. You search for papers, get a structured summary, a
 3. The model answers from those passages and nothing else.
 4. The passages are shown with the answer, so you can check it yourself.
 
-Built with LangChain and Streamlit.
+Built with LangChain.
 
 </details>
 
-[View the repository](https://github.com/AyazAhmad03/RABOT)
+[View the repository](https://github.com/AyazAhmad03/RABOT-Research-Analyst-Assistant-BOT-)
 
 ## More projects
 
 <img align="right" width="88" src="assets/mlpilot.svg" alt="MLPilot icon">
 
-**[MLPilot](https://github.com/AyazAhmad03/MLPilot)** · Autonomous ML agent
+**[MLPilot](https://mlpilot.ayaza.me)** · Autonomous ML agent
 
-An AI agent that automates the machine learning workflow end to end: dataset analysis, preprocessing, model training and evaluation, with minimal manual steps. Built in Python.
+A multi-agent system or platform that automates the machine learning workflow end to end: dataset analysis, preprocessing, model training and evaluation, with minimal manual steps. Built in Python using langgraph.
+
+</details>
+
+[View the repository](https://github.com/AyazAhmad03/MLPilot)
+
+**[Loan Assitant](https://mlpilot.ayaza.me)** · AI-Powered Loan Assistance System
+
+Developed an AI-powered Loan Assistant using Python and FastAPI to streamline loan-related queries and automate employee assistance. Implemented an intelligent workflow that processes employee queries, identifies loan-related intents, retrieves relevant applicant and loan information, and generates context-aware responses using LLMs.
+
+</details>
+
+[View the repository](https://github.com/AyazAhmad03/Loan-Assistant)
+
 
 <br clear="right">
 
