@@ -36,7 +36,7 @@ Built with LangChain.
 
 ### [MLPilot](https://mlpilot.ayaza.me) · Autonomous ML agent
 
-A multi-agent system or platform that automates the machine learning workflow end to end: dataset analysis, preprocessing, model training and evaluation, with minimal manual steps. Built in Python using langgraph.
+A multi-agent system that automates the machine learning workflow end to end: dataset analysis, preprocessing, model training and evaluation, with minimal manual steps. Built in Python using langgraph.
 
 </details>
 
