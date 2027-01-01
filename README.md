@@ -8,6 +8,8 @@ I'm Ayaz, a final-year B.Tech student in Artificial Intelligence and Machine Lea
 
 ## [RABOT](https://rabot.ayaza.me) · Research assistant
 
+<img align="right" width="88" src="assets/rabot.svg" alt="RABOT icon">
+
 Can an AI assistant answer a question using only what the paper actually says?
 
 RABOT is my attempt at a yes. You search for papers, get a structured summary, and ask questions that are answered strictly from the paper's own text, with the source passages shown next to every answer.
@@ -40,7 +42,11 @@ A multi-agent system or platform that automates the machine learning workflow en
 
 [View the repository](https://github.com/AyazAhmad03/MLPilot)
 
+<br clear="right">
+
 ---
+
+<img align="right" width="88" src="assets/loan.svg" alt="Loan Assistant icon">
 
 ### [Loan Assistant](https://github.com/AyazAhmad03/Loan-Assistant) · AI-Powered Loan Assistance System
 
@@ -49,6 +55,8 @@ Developed an AI-powered Loan Assistant using Python and FastAPI to streamline lo
 </details>
 
 [View the repository](https://github.com/AyazAhmad03/Loan-Assistant)
+
+<br clear="right">
 
 ---
 
