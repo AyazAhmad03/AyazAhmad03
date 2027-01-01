@@ -43,6 +43,7 @@ A multi-agent system or platform that automates the machine learning workflow en
 [View the repository](https://github.com/AyazAhmad03/MLPilot)
 
 <br clear="right">
+
 ---
 <img align="right" width="88" src="assets/loan.svg" alt="Loan Assistant icon">
 
